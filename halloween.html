@@ -8,7 +8,7 @@
     />
     <meta
       name="description"
-      content="2026 DIY Halloween Costume Show & Contest - From Waste to Wonder."
+      content="2026 DIY Halloween Costume Show & Contest - From Waste to Wonder. Watch the submissions and vote for your favorite!"
     />
     <meta name="author" content="Youth STEAM Initiative" />
     <title>DIY Halloween Costume Contest 2026 | YSI</title>
@@ -56,19 +56,6 @@
       .text-orange {
         color: #f7841e;
       }
-      .btn-orange {
-        background-color: #f7841e;
-        border-color: #f7841e;
-        color: #fff;
-      }
-      .btn-orange:hover {
-        background-color: #e0700f;
-        border-color: #e0700f;
-        color: #fff;
-      }
-      .countdown-box {
-        min-width: 78px;
-      }
     </style>
   </head>
 
@@ -78,46 +65,81 @@
       <div class="container px-4">
         <h1 class="halloween-title display-3 mb-1">2026 DIY Halloween</h1>
         <h2 class="fw-bold mb-3">Costume Show &amp; Contest</h2>
-        <p class="halloween-tagline fs-4 mb-1">From Waste to Wonder!</p>
-        <a
-          href="https://forms.gle/6Xm1AycnzsEqZ9Mr9"
-          target="_blank"
-          class="btn btn-orange btn-lg rounded-pill px-4 mb-4"
-        >
-          <i class="bi bi-camera-fill me-2"></i>Submit Your Costume
-        </a>
-
-        <p class="text-white-50 mb-3">Submissions close November 7, 2026</p>
-
-        <div
-          id="countdown"
-          class="d-flex justify-content-center gap-2 gap-sm-3"
-        >
-          <div class="countdown-box rounded-3 px-2 py-2">
-            <div id="cd-days" class="fs-2 fw-bold text-orange">0</div>
-            <div class="small text-white-50">Days</div>
-          </div>
-          <div class="countdown-box rounded-3 px-2 py-2">
-            <div id="cd-hours" class="fs-2 fw-bold text-orange">0</div>
-            <div class="small text-white-50">Hours</div>
-          </div>
-          <div class="countdown-box rounded-3 px-2 py-2">
-            <div id="cd-minutes" class="fs-2 fw-bold text-orange">0</div>
-            <div class="small text-white-50">Minutes</div>
-          </div>
-          <div class="countdown-box rounded-3 px-2 py-2">
-            <div id="cd-seconds" class="fs-2 fw-bold text-orange">0</div>
-            <div class="small text-white-50">Seconds</div>
-          </div>
-        </div>
-        <p id="countdown-closed" class="d-none mb-0">
-          Submissions are now closed. Thank you to everyone who entered!
+        <p class="halloween-tagline fs-4 mb-3">From Waste to Wonder!</p>
+        <p class="fs-5 mb-3">
+          Submissions are closed. Thank you to everyone who entered!<br />
+          <strong class="text-orange">Voting is now open!</strong>
         </p>
       </div>
     </header>
-    <section class="page-section py-5 mt-5" id="services">
+
+    <section class="page-section py-5 mt-5" id="watch-vote">
       <div class="container px-4 px-lg-5">
-        <div class="row align-items-center mt-5">
+        <h2 class="mb-3 text-primary text-center fw-bold">Watch &amp; Vote</h2>
+        <hr class="divider" />
+        <p class="text-muted text-center fs-5 mb-4">
+          Watch all the amazing costume submissions, then vote for your
+          favorite!
+        </p>
+
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-7">
+            <div class="ratio ratio-16x9 rounded overflow-hidden shadow">
+              <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/9MFpHD8XGRw?si=CayWlrLFN0CwwNoi"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+              <a
+                href="https://www.youtube.com/watch?v=9MFpHD8XGRw"
+                target="_blank"
+                class="btn btn-danger btn-lg rounded-pill px-4"
+              >
+                <i class="bi bi-youtube me-2"></i>Watch on YouTube
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 text-center">
+            <div class="vote-highlight rounded-4 p-4">
+              <h3 class="fw-bold mb-3">
+                <i class="bi bi-qr-code-scan me-2"></i>Cast Your Vote!
+              </h3>
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSep3VIXZHVs2bciBbxVfTmMwKlESB8bEx96ounoxvzi23GPDQ/viewform"
+                target="_blank"
+                class="qr-link d-inline-block mb-3"
+              >
+                <img
+                  src="images/vote-qr.png"
+                  alt="QR code linking to the voting form"
+                  class="img-fluid rounded-3"
+                />
+              </a>
+              <p class="fs-4 fw-bold mb-1">
+                <i class="text-orange me-1"></i>
+                Click or Scan the QR code to vote!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row align-items-center mt-5 pt-4">
           <div class="col-lg-7 mb-4 mb-lg-0">
             <h2 class="mb-3 text-primary text-center fw-bold">
               Project Description
@@ -125,29 +147,16 @@
             <hr class="divider" />
             <p class="text-muted">
               Why buy an expensive costume when you can make something yourself?
-              This Halloween, we're challenging you to turn cardboard boxes,
-              plastic bags, old clothes, bedsheets, or face painting
-              into a unique costume. It's a way to make Halloween more
-              creative, more fun, and a lot greener!
+              This Halloween, we challenged our community to turn cardboard
+              boxes, plastic bags, old clothes, bedsheets, or face painting into
+              a unique costume. It's a way to make Halloween more creative, more
+              fun, and a lot greener!
             </p>
             <p class="text-muted">
-              The contest is held online. Take a photo of
-              your costume and submit it through our form. Winners will
-              be chosen by community voting.
+              Participants of all ages submitted photos of their creations
+              online. Now the winners will be chosen by community voting, so
+              watch the video and vote for your favorite!
             </p>
-            <p class="text-muted mb-4">
-              All ages are welcome. No expensive materials or skills
-              needed, just creativity!
-            </p>
-            <div class="text-center">
-              <a
-                href="https://forms.gle/6Xm1AycnzsEqZ9Mr9"
-                target="_blank"
-                class="btn btn-primary btn-lg px-4"
-              >
-                <i class="bi bi-camera me-2"></i>Submit Your Costume
-              </a>
-            </div>
           </div>
 
           <div class="col-lg-4 offset-lg-1 text-center">
@@ -162,40 +171,29 @@
           </div>
         </div>
 
-        <div class="row mt-5 g-4 text-center">
-          <div class="col-md-4">
-            <div class="card h-100 border-0">
-              <div class="card-body p-4">
-                <i class="bi bi-calendar-event fs-1 text-primary"></i>
-                <h5 class="fw-bold mt-3">Deadline</h5>
-                <p class="text-muted mb-0">
-                  Submissions are open until <strong>November 7, 2026</strong>
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card h-100 border-0">
-              <div class="card-body p-4">
-                <i class="bi bi-recycle fs-1 text-primary"></i>
-                <h5 class="fw-bold mt-3">Materials</h5>
-                <p class="text-muted mb-0">
-                  Cardboard, plastic bags, old clothes, bedsheets, face paint,
-                  anything you'd otherwise throw away
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card h-100 border-0">
-              <div class="card-body p-4">
-                <i class="bi bi-people fs-1 text-primary"></i>
-                <h5 class="fw-bold mt-3">Who Can Join</h5>
-                <p class="text-muted mb-0">
-                  Everyone! Kids, teens, adults, and families are all welcome
-                </p>
-              </div>
-            </div>
+        <div class="row mt-5">
+          <div class="col-lg-8 mx-auto">
+            <h2 class="mb-3 text-primary text-center fw-bold">How to Vote</h2>
+            <hr class="divider" />
+            <ol class="text-muted fs-5">
+              <li class="mb-2">
+                Watch the costume submissions video on
+                <a
+                  href="https://www.youtube.com/watch?v=9MFpHD8XGRw"
+                  target="_blank"
+                  >YouTube</a
+                >
+              </li>
+              <li class="mb-2">
+                Click (or scan) the QR code above to open the
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSep3VIXZHVs2bciBbxVfTmMwKlESB8bEx96ounoxvzi23GPDQ/viewform"
+                  target="_blank"
+                  >voting form</a
+                >.
+              </li>
+              <li class="mb-2">Choose your favorite costume and submit.</li>
+            </ol>
           </div>
         </div>
 
@@ -211,7 +209,7 @@
                   ><i class="bi bi-trophy-fill text-warning me-2"></i>First
                   Place</span
                 >
-                <span class="text-muted">$50 - 1 winner</span>
+                <span class="text-muted">$50</span>
               </li>
               <li
                 class="list-group-item d-flex justify-content-between align-items-center"
@@ -220,7 +218,7 @@
                   ><i class="bi bi-trophy-fill text-secondary me-2"></i>Second
                   Place</span
                 >
-                <span class="text-muted">$40 - 2 winners</span>
+                <span class="text-muted">$40</span>
               </li>
               <li
                 class="list-group-item d-flex justify-content-between align-items-center"
@@ -229,7 +227,7 @@
                   ><i class="bi bi-trophy-fill me-2" style="color: #b87333"></i
                   >Third Place</span
                 >
-                <span class="text-muted">$30 - 3 winners</span>
+                <span class="text-muted">$30</span>
               </li>
             </ul>
             <p class="text-muted text-center">
@@ -237,30 +235,6 @@
               Amazon gift card along with a Sustainability Achievement Award
               Letter from YSI.
             </p>
-          </div>
-        </div>
-
-        <div class="row mt-5">
-          <div class="col-lg-8 mx-auto">
-            <h2 class="mb-3 text-primary text-center fw-bold">How to Enter</h2>
-            <hr class="divider" />
-            <ol class="text-muted fs-5">
-              <li class="mb-2">
-                Gather recyclable or reusable materials from around your home.
-              </li>
-              <li class="mb-2">
-                Need ideas? Check out online tutorials, YouTube videos, or AI
-                tools for step-by-step instructions.
-              </li>
-              <li class="mb-2">Build your costume and take a photo of it.</li>
-              <li class="mb-2">
-                Submit your photo through the
-                <a href="https://forms.gle/6Xm1AycnzsEqZ9Mr9" target="_blank"
-                  >online submission form</a
-                >
-                by November 7.
-              </li>
-            </ol>
           </div>
         </div>
 
@@ -297,13 +271,15 @@
             </h2>
             <hr class="divider" />
             <h3 class="text-muted text-center">
-              <a target="_blank" href="https://forms.gle/6Xm1AycnzsEqZ9Mr9"
-                >Costume Submission Form</a
+              <a
+                target="_blank"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSep3VIXZHVs2bciBbxVfTmMwKlESB8bEx96ounoxvzi23GPDQ/viewform"
+                >Voting Form</a
               ><br />
               <a
                 target="_blank"
-                href="https://www.youtube.com/results?search_query=DIY+recycled+halloween+costume"
-                >DIY Recycled Costume Tutorials</a
+                href="https://www.youtube.com/watch?v=9MFpHD8XGRw"
+                >Submissions Video (YouTube)</a
               ><br />
               <a target="_blank" href="images/halloweenposter.png"
                 >Download the Poster</a
@@ -322,8 +298,11 @@
     <footer-component></footer-component>
 
     <script src="components/nav-component.js" type="text/javascript"></script>
-  <script src="components/footer-component.js" type="text/javascript"></script>
-    
+    <script
+      src="components/footer-component.js"
+      type="text/javascript"
+    ></script>
+
     <!-- Bootstrap core JS-->
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
@@ -334,36 +313,5 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
     <!-- Core theme JS-->
     <script src="js/scripts.js"></script>
-    <script>
-      (function () {
-        const deadline = new Date("2026-11-07T23:59:59-05:00").getTime();
-
-        function update() {
-          const diff = deadline - Date.now();
-
-          if (diff <= 0) {
-            document.getElementById("countdown").classList.add("d-none");
-            document
-              .getElementById("countdown-closed")
-              .classList.remove("d-none");
-            clearInterval(timer);
-            return;
-          }
-
-          document.getElementById("cd-days").textContent = Math.floor(
-            diff / 86400000,
-          );
-          document.getElementById("cd-hours").textContent =
-            Math.floor(diff / 3600000) % 24;
-          document.getElementById("cd-minutes").textContent =
-            Math.floor(diff / 60000) % 60;
-          document.getElementById("cd-seconds").textContent =
-            Math.floor(diff / 1000) % 60;
-        }
-
-        const timer = setInterval(update, 1000);
-        update();
-      })();
-    </script>
   </body>
 </html>
