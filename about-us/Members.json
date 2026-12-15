@@ -81,12 +81,12 @@
       "csExperience": "Davinci Resolve"
     },
     {
-      "imageLink": "LeoChen.jpg",
+      "imageLink": "LeoChenNew.png",
       "firstName": "Leo",
       "lastName": "Chen",
       "grade": "8",
-      "hobbies": "Coding, math, golfing, mountain biking, piano, and video games",
-      "csExperience": "Python, Java, some HTML/CSS"
+      "hobbies": "Coding, music composition, golfing, speedcubing, piano, mallet percussion, skiing",
+      "csExperience": "Python, Java, some HTML/CSS/JS"
     },
     {
       "imageLink": "AndrewDuan.png",
