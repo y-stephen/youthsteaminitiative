@@ -8,7 +8,7 @@
     />
     <meta
       name="description"
-      content="2026 DIY Halloween Costume Show & Contest - From Waste to Wonder. Watch the submissions and vote for your favorite!"
+      content="2026 DIY Halloween Costume Show & Contest - From Waste to Wonder. Voting has closed. See the winners chosen by community vote!"
     />
     <meta name="author" content="Youth STEAM Initiative" />
     <title>DIY Halloween Costume Contest 2026 | YSI</title>
@@ -56,6 +56,38 @@
       .text-orange {
         color: #f7841e;
       }
+      .winner-card {
+        border: 0;
+        border-radius: 1rem;
+        overflow: hidden;
+        transition: transform 0.2s ease;
+      }
+      .winner-card .winner-photo {
+        width: 100%;
+        height: 360px;
+        object-fit: contain;
+        background-color: #2b1d3f;
+      }
+      .winner-card .card-header {
+        border: 0;
+        font-weight: 700;
+        font-size: 1.25rem;
+        color: #fff;
+        padding: 0.75rem 1rem;
+      }
+      .winner-gold .card-header {
+        background-color: #d4a017;
+      }
+      .winner-silver .card-header {
+        background-color: #8a8f98;
+      }
+      .winner-bronze .card-header {
+        background-color: #b87333;
+      }
+      .winner-card .costume-number {
+        font-size: 0.95rem;
+        letter-spacing: 1px;
+      }
     </style>
   </head>
 
@@ -67,24 +99,97 @@
         <h2 class="fw-bold mb-3">Costume Show &amp; Contest</h2>
         <p class="halloween-tagline fs-4 mb-3">From Waste to Wonder!</p>
         <p class="fs-5 mb-3">
-          Submissions are closed. Thank you to everyone who entered!<br />
-          <strong class="text-orange">Voting is now open!</strong>
+          Voting has closed. Thank you to everyone who entered and voted!<br />
+          <strong class="text-orange">See the winners below!</strong>
         </p>
       </div>
     </header>
 
-    <section class="page-section py-5 mt-5" id="watch-vote">
+    <section class="page-section py-5 mt-5" id="results">
       <div class="container px-4 px-lg-5">
-        <h2 class="mb-3 text-primary text-center fw-bold">Watch &amp; Vote</h2>
+        <h2 class="mb-3 text-primary text-center fw-bold">Winners</h2>
         <hr class="divider" />
-        <p class="text-muted text-center fs-5 mb-4">
-          Watch all the amazing costume submissions, then vote for your
-          favorite!
-        </p>
 
-        <div class="row g-5 align-items-center">
-          <div class="col-lg-7">
-            <div class="ratio ratio-16x9 rounded overflow-hidden shadow">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <div class="card winner-card winner-gold h-100 text-center">
+              <div class="card-header">
+                <i class="bi bi-trophy-fill me-2"></i>First Place
+              </div>
+              <a href="images/chainsaw-man.png" target="_blank">
+                <img
+                  src="images/chainsaw-man.png"
+                  alt="Costume #8: a Chainsaw Man costume with a cardboard chainsaw head, white shirt and tie"
+                  class="winner-photo"
+                />
+              </a>
+              <div class="card-body">
+                <p class="costume-number text-muted mb-1">Costume #8</p>
+                <h4 class="fw-bold mb-1">Chainsaw Man</h4>
+                <p class="text-muted mb-0">$50 Amazon gift card</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card winner-card winner-silver h-100 text-center">
+              <div class="card-header">
+                <i class="bi bi-trophy-fill me-2"></i>Second Place
+              </div>
+              <a href="images/batman-villains.png" target="_blank">
+                <img
+                  src="images/batman-villains.png"
+                  alt="Costume #19: a group of five dressed as Batman villains in front of a front door"
+                  class="winner-photo"
+                />
+              </a>
+              <div class="card-body">
+                <p class="costume-number text-muted mb-1">Costume #19</p>
+                <h4 class="fw-bold mb-1">Batman Villains</h4>
+                <p class="text-muted mb-0">$40 Amazon gift card</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card winner-card winner-bronze h-100 text-center">
+              <div class="card-header">
+                <i class="bi bi-trophy-fill me-2"></i>Third Place
+              </div>
+              <a href="images/emberflame.png" target="_blank">
+                <img
+                  src="images/emberflame.png"
+                  alt="Costume #1: Emberflame, a cardboard beaked mask with a glowing red dragon-head hand piece"
+                  class="winner-photo"
+                />
+              </a>
+              <div class="card-body">
+                <p class="costume-number text-muted mb-1">Costume #1</p>
+                <h4 class="fw-bold mb-1">Emberflame</h4>
+                <p class="text-muted mb-0">$30 Amazon gift card</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-muted text-center mt-5 mb-0">
+          Each winner will also receive a Sustainability Achievement Award
+          Letter from YSI. Thank you to everyone who voted. We also plan to host
+          this event again next year!
+        </p>
+      </div>
+    </section>
+
+    <section class="page-section py-5" id="watch">
+      <div class="container px-4 px-lg-5">
+        <h2 class="mb-3 text-primary text-center fw-bold">
+          Watch the Submissions
+        </h2>
+        <hr class="divider" />
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="ratio ratio-16x9 rounded overflow-hidden">
               <iframe
                 width="560"
                 height="315"
@@ -104,38 +209,6 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
-              <a
-                href="https://www.youtube.com/watch?v=9MFpHD8XGRw"
-                target="_blank"
-                class="btn btn-danger btn-lg rounded-pill px-4"
-              >
-                <i class="bi bi-youtube me-2"></i>Watch on YouTube
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-5 text-center">
-            <div class="vote-highlight rounded-4 p-4">
-              <h3 class="fw-bold mb-3">
-                <i class="bi bi-qr-code-scan me-2"></i>Cast Your Vote!
-              </h3>
-              <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLSep3VIXZHVs2bciBbxVfTmMwKlESB8bEx96ounoxvzi23GPDQ/viewform"
-                target="_blank"
-                class="qr-link d-inline-block mb-3"
-              >
-                <img
-                  src="images/vote-qr.png"
-                  alt="QR code linking to the voting form"
-                  class="img-fluid rounded-3"
-                />
-              </a>
-              <p class="fs-4 fw-bold mb-1">
-                <i class="text-orange me-1"></i>
-                Click or Scan the QR code to vote!
-              </p>
-            </div>
           </div>
         </div>
 
@@ -154,8 +227,7 @@
             </p>
             <p class="text-muted">
               Participants of all ages submitted photos of their creations
-              online. Now the winners will be chosen by community voting, so
-              watch the video and vote for your favorite!
+              online, and the winners were chosen by community voting.
             </p>
           </div>
 
@@ -173,32 +245,6 @@
 
         <div class="row mt-5">
           <div class="col-lg-8 mx-auto">
-            <h2 class="mb-3 text-primary text-center fw-bold">How to Vote</h2>
-            <hr class="divider" />
-            <ol class="text-muted fs-5">
-              <li class="mb-2">
-                Watch the costume submissions video on
-                <a
-                  href="https://www.youtube.com/watch?v=9MFpHD8XGRw"
-                  target="_blank"
-                  >YouTube</a
-                >
-              </li>
-              <li class="mb-2">
-                Click (or scan) the QR code above to open the
-                <a
-                  href="https://docs.google.com/forms/d/e/1FAIpQLSep3VIXZHVs2bciBbxVfTmMwKlESB8bEx96ounoxvzi23GPDQ/viewform"
-                  target="_blank"
-                  >voting form</a
-                >.
-              </li>
-              <li class="mb-2">Choose your favorite costume and submit.</li>
-            </ol>
-          </div>
-        </div>
-
-        <div class="row mt-5">
-          <div class="col-lg-8 mx-auto">
             <h2 class="mb-3 text-primary text-center fw-bold">Awards</h2>
             <hr class="divider" />
             <ul class="list-group list-group-flush fs-5 mb-3">
@@ -207,7 +253,7 @@
               >
                 <span
                   ><i class="bi bi-trophy-fill text-warning me-2"></i>First
-                  Place</span
+                  Place: Costume #8 (Chainsaw Man)</span
                 >
                 <span class="text-muted">$50</span>
               </li>
@@ -216,7 +262,7 @@
               >
                 <span
                   ><i class="bi bi-trophy-fill text-secondary me-2"></i>Second
-                  Place</span
+                  Place: Costume #19 (Batman Villains)</span
                 >
                 <span class="text-muted">$40</span>
               </li>
@@ -225,13 +271,13 @@
               >
                 <span
                   ><i class="bi bi-trophy-fill me-2" style="color: #b87333"></i
-                  >Third Place</span
+                  >Third Place: Costume #1 (Emberflame)</span
                 >
                 <span class="text-muted">$30</span>
               </li>
             </ul>
             <p class="text-muted text-center">
-              Winners are selected by community voting and will receive an
+              Winners were selected by community voting and will receive an
               Amazon gift card along with a Sustainability Achievement Award
               Letter from YSI.
             </p>
@@ -271,11 +317,6 @@
             </h2>
             <hr class="divider" />
             <h3 class="text-muted text-center">
-              <a
-                target="_blank"
-                href="https://docs.google.com/forms/d/e/1FAIpQLSep3VIXZHVs2bciBbxVfTmMwKlESB8bEx96ounoxvzi23GPDQ/viewform"
-                >Voting Form</a
-              ><br />
               <a
                 target="_blank"
                 href="https://www.youtube.com/watch?v=9MFpHD8XGRw"
