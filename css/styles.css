@@ -4986,6 +4986,19 @@ fieldset:disabled .btn {
   vertical-align: baseline;
   border-radius: 0.25rem;
 }
+.location-change-tag {
+  background-color: #dceaf6;
+  color: #173b60;
+  z-index: 1;
+  animation: location-tag-appear 0.6s ease-out both;
+}
+@keyframes location-tag-appear {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .location-change-tag { animation: none; }
+}
 .badge:empty {
   display: none;
 }

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Youth STEAM Initiative//Spark of Creativity//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:spark-projection-27@lexyouthstem.org
+DTSTAMP:20261220T120000Z
+DTSTART:20270109T213000Z
+SUMMARY:Spark of Creativity Projection Mapping
+LOCATION:Depot Square Building\, 13 Depot Square\, Lexington\, MA 02420
+DESCRIPTION:Munroe Arts Illumination Night. Start time: 4:30 PM Eastern.
+END:VEVENT
+END:VCALENDAR
